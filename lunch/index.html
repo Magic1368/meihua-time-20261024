@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f3f6f2">
+  <meta name="description" content="桂城天安数码城周边午餐抽签：200米、500米、1公里，抽店名或餐饮类型。无需登录，打开即用。">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="饭点儿">
+  <title>饭点儿 · 桂城午餐转盘</title>
+  <link rel="icon" type="image/svg+xml" href="./icon.svg">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <main class="app">
+    <header class="topbar"><a class="brand" href="./" aria-label="饭点儿首页"><img src="./icon.svg" alt="" width="34" height="34"><span>饭点儿</span></a><span class="top-note">桂城午餐抽签</span></header>
+    <section class="intro" aria-labelledby="page-title"><p class="eyebrow">到饭点了，别再纠结</p><h1 id="page-title">午饭，<br>交给<span>运气。</span></h1><p class="location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-12A7 7 0 0 0 5 9c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.3"/></svg>天安数码城6期1座 · 周边好好吃饭</p></section>
+    <section class="picker" aria-label="午餐随机选择">
+      <div class="range-heading"><h2>今天愿意走多远？</h2><span>按直线距离</span></div>
+      <div class="ranges" role="group" aria-label="选择距离范围">
+        <button data-radius="200" aria-pressed="false"><strong>200<span>米</span></strong><small id="count-200"></small></button>
+        <button data-radius="500" aria-pressed="false"><strong>500<span>米</span></strong><small id="count-500"></small></button>
+        <button data-radius="1000" aria-pressed="true"><strong>1<span>公里</span></strong><small id="count-1000"></small></button>
+      </div>
+      <div class="mode-tabs" role="tablist" aria-label="转盘种类"><button id="tab-shop" role="tab" aria-controls="wheel-panel" aria-selected="true" data-mode="shop">抽店名</button><button id="tab-type" role="tab" aria-controls="wheel-panel" aria-selected="false" data-mode="type" tabindex="-1">抽类型</button></div>
+      <div id="wheel-panel" role="tabpanel" aria-labelledby="tab-shop">
+        <div class="wheel-area"><div class="wheel-shadow"></div><div id="wheel" class="wheel"></div><div class="pointer" aria-hidden="true"></div></div>
+        <p id="wheel-caption" class="wheel-caption"></p>
+        <div class="result" id="result" aria-live="polite" aria-atomic="true"><p id="result-label" class="result-label">下一顿的小惊喜</p><h2 id="result-title">今天会抽中哪一家？</h2><p id="result-detail">选好距离，点一下就出发。</p><a id="result-map" class="result-link" target="_blank" rel="noopener noreferrer" hidden>在地图中查看</a><button id="result-type-list" class="result-link" hidden>查看这一类店铺</button></div>
+        <div class="draw-dock"><button id="spin" class="spin-button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="8" cy="8" r="1"/><circle cx="16" cy="8" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="8" cy="16" r="1"/><circle cx="16" cy="16" r="1"/></svg><span id="spin-label">帮我选一家</span></button></div>
+      </div>
+    </section>
+    <section class="directory" aria-labelledby="directory-title">
+      <button class="directory-toggle" id="directory-toggle" aria-expanded="false" aria-controls="directory-content"><span><strong id="directory-title">附近的午餐清单</strong><small id="directory-count"></small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button>
+      <div id="directory-content" hidden><label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><span class="sr-only">搜索店名、类型或地址</span><input id="search" type="search" placeholder="搜索店名、类型或地址" autocomplete="off"></label><p id="search-count" class="search-count" aria-live="polite"></p><ul id="shops" class="shop-list"></ul></div>
+    </section>
+    <footer><p>吃得开心，比纠结更重要。</p><small>已采集85家，仍非全量。资料整理于2026年12月3日。<br>标“约”的距离按公开坐标估算，边界可能有偏差。<br>未逐店核验营业状态，出发前可在地图确认。</small><div class="footer-bottom"><span>无需登录 · 打开即用</span><span>饭点儿</span></div></footer>
+  </main>
+</body>
+</html>
