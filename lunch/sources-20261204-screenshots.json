@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-04",
+  "source": "用户本轮提供的4张地图截图；未上传或公开原图",
+  "counts": {
+    "before": {
+      "200": 11,
+      "500": 57,
+      "1000": 98
+    },
+    "after": {
+      "200": 19,
+      "500": 68,
+      "1000": 109
+    }
+  },
+  "method": "逐图识别餐饮名称，与现有清单按店名及位置去重。图1以8家已有餐馆的地图距离和图中位置作粗略比例参照；图2至4按重复地标定位。所有新增距离取整至10米并标约，均为估算。",
+  "distanceLimitations": "截图缺少中心点完整测距信息，且高德截图含斜视效果；尤其潮轩私房菜、三津汤包、叶记烧腊快餐、味都瓦罐饭为跨图粗估，不应视作实测或准确步行距离。200米边界可能有误差。",
+  "geometricReference": {
+    "image": 1,
+    "centerPixelEstimate": [
+      1045,
+      2137
+    ],
+    "pixelsPerMeterEstimate": 8.69,
+    "referenceShops": [
+      "燊荣记",
+      "东北饺子馆",
+      "开心花甲粉(庆平路店)",
+      "黄大妈超级木桶饭(圆方广场店)",
+      "邓氏老海记顺德烧鹅(桂城店)",
+      "依立香饭·紫砂鸡汤煲饭(天安数码城店)",
+      "潮汕物个猪脚饭(圆方广场店)",
+      "穆蓝拉面(圆方广场店)"
+    ]
+  },
+  "added": [
+    {
+      "name": "老狼烧鸡",
+      "short": "老狼烧鸡",
+      "type": "烧腊卤味",
+      "address": "简平路西侧，圆方广场西北侧（截图位置）",
+      "distance": 260,
+      "estimate": true,
+      "source": "https://map.baidu.com/search/%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E5%9C%86%E6%96%B9%E5%B9%BF%E5%9C%BA%20%E8%80%81%E7%8B%BC%E7%83%A7%E9%B8%A1/@12598825.78,2618439.56,19z?querytype=s&wd=%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E5%9C%86%E6%96%B9%E5%B9%BF%E5%9C%BA%20%E8%80%81%E7%8B%BC%E7%83%A7%E9%B8%A1&c=138&from=webmap",
+      "checkedAt": "2026-12-04",
+      "sourceType": "用户提供的地图截图",
+      "sourceImages": [
+        1
+      ],
+      "distanceSource": "依据截图相对位置粗估，取整至10米，非地图实测"
+    },
+    {
+      "name": "喜铺破包子",
+      "short": "喜铺破包子",
+      "type": "包点小吃",
+      "address": "圆方广场员工村3栋西侧，百果园旁（截图位置）",
+      "distance": 230,
+      "estimate": true,
+      "source": "https://map.baidu.com/search/%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E5%9C%86%E6%96%B9%E5%B9%BF%E5%9C%BA%20%E5%96%9C%E9%93%BA%E7%A0%B4%E5%8C%85%E5%AD%90/@12598825.78,2618439.56,19z?querytype=s&wd=%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E5%9C%86%E6%96%B9%E5%B9%BF%E5%9C%BA%20%E5%96%9C%E9%93%BA%E7%A0%B4%E5%8C%85%E5%AD%90&c=138&from=webmap",
+      "checkedAt": "2026-12-04",
+      "sourceType": "用户提供的地图截图",
+      "sourceImages": [
+        1,
+        2
+      ],
+      "distanceSource": "依据截图相对位置粗估，取整至10米，非地图实测"
+    },
+    {
+      "name": "星杨餐饮店",
+      "short": "星杨餐饮店",
+      "type": "中式快餐",
+      "address": "圆方广场员工村4栋东侧（截图位置）",
+      "distance": 200,
+      "estimate": true,
+      "source": "https://map.baidu.com/search/%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E5%9C%86%E6%96%B9%E5%B9%BF%E5%9C%BA%20%E6%98%9F%E6%9D%A8%E9%A4%90%E9%A5%AE%E5%BA%97/@12598825.78,2618439.56,19z?querytype=s&wd=%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E5%9C%86%E6%96%B9%E5%B9%BF%E5%9C%BA%20%E6%98%9F%E6%9D%A8%E9%A4%90%E9%A5%AE%E5%BA%97&c=138&from=webmap",
+      "checkedAt": "2026-12-04",
+      "sourceType": "用户提供的地图截图",
+      "sourceImages": [
+        1
+      ],
+      "distanceSource": "依据截图相对位置粗估，取整至10米，非地图实测"
+    },
+    {
+      "name": "桂螺春·螺蛳粉",
+      "short": "桂螺春螺蛳粉",
+      "type": "粉面",
+      "address": "圆方广场员工村5栋西侧，依立香饭附近（截图位置）",
+      "distance": 190,
+      "estimate": true,
+      "source": "https://map.baidu.com/search/%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E5%9C%86%E6%96%B9%E5%B9%BF%E5%9C%BA%20%E6%A1%82%E8%9E%BA%E6%98%A5%C2%B7%E8%9E%BA%E8%9B%B3%E7%B2%89/@12598825.78,2618439.56,19z?querytype=s&wd=%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E5%9C%86%E6%96%B9%E5%B9%BF%E5%9C%BA%20%E6%A1%82%E8%9E%BA%E6%98%A5%C2%B7%E8%9E%BA%E8%9B%B3%E7%B2%89&c=138&from=webmap",
+      "checkedAt": "2026-12-04",
+      "sourceType": "用户提供的地图截图",
+      "sourceImages": [
+        1
+      ],
+      "distanceSource": "依据截图相对位置粗估，取整至10米，非地图实测"
+    },
+    {
+      "name": "妙记紫金八刀汤",
+      "short": "妙记八刀汤",
+      "type": "中式快餐",
+      "address": "圆方广场员工村5栋西南侧（截图位置）",
+      "distance": 160,
+      "estimate": true,
+      "source": "https://map.baidu.com/search/%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E5%9C%86%E6%96%B9%E5%B9%BF%E5%9C%BA%20%E5%A6%99%E8%AE%B0%E7%B4%AB%E9%87%91%E5%85%AB%E5%88%80%E6%B1%A4/@12598825.78,2618439.56,19z?querytype=s&wd=%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E5%9C%86%E6%96%B9%E5%B9%BF%E5%9C%BA%20%E5%A6%99%E8%AE%B0%E7%B4%AB%E9%87%91%E5%85%AB%E5%88%80%E6%B1%A4&c=138&from=webmap",
+      "checkedAt": "2026-12-04",
+      "sourceType": "用户提供的地图截图",
+      "sourceImages": [
+        1,
+        4
+      ],
+      "distanceSource": "依据截图相对位置粗估，取整至10米，非地图实测"
+    },
+    {
+      "name": "三津汤包",
+      "short": "三津汤包",
+      "type": "包点小吃",
+      "address": "圆方广场员工村西侧，妙记与稻香味之间（截图位置）",
+      "distance": 160,
+      "estimate": true,
+      "source": "https://map.baidu.com/search/%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E5%9C%86%E6%96%B9%E5%B9%BF%E5%9C%BA%20%E4%B8%89%E6%B4%A5%E6%B1%A4%E5%8C%85/@12598825.78,2618439.56,19z?querytype=s&wd=%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E5%9C%86%E6%96%B9%E5%B9%BF%E5%9C%BA%20%E4%B8%89%E6%B4%A5%E6%B1%A4%E5%8C%85&c=138&from=webmap",
+      "checkedAt": "2026-12-04",
+      "sourceType": "用户提供的地图截图",
+      "sourceImages": [
+        4
+      ],
+      "distanceSource": "依据截图相对位置粗估，取整至10米，非地图实测"
+    },
+    {
+      "name": "稻香味现炒社区厨房",
+      "short": "稻香味现炒",
+      "type": "中式快餐",
+      "address": "圆方广场员工村6栋西侧，穆蓝拉面旁（截图位置）",
+      "distance": 150,
+      "estimate": true,
+      "source": "https://map.baidu.com/search/%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E5%9C%86%E6%96%B9%E5%B9%BF%E5%9C%BA%20%E7%A8%BB%E9%A6%99%E5%91%B3%E7%8E%B0%E7%82%92%E7%A4%BE%E5%8C%BA%E5%8E%A8%E6%88%BF/@12598825.78,2618439.56,19z?querytype=s&wd=%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E5%9C%86%E6%96%B9%E5%B9%BF%E5%9C%BA%20%E7%A8%BB%E9%A6%99%E5%91%B3%E7%8E%B0%E7%82%92%E7%A4%BE%E5%8C%BA%E5%8E%A8%E6%88%BF&c=138&from=webmap",
+      "checkedAt": "2026-12-04",
+      "sourceType": "用户提供的地图截图",
+      "sourceImages": [
+        1,
+        4
+      ],
+      "distanceSource": "依据截图相对位置粗估，取整至10米，非地图实测"
+    },
+    {
+      "name": "甄功夫牛杂",
+      "short": "甄功夫牛杂",
+      "type": "牛杂小吃",
+      "address": "圆方广场员工村6栋南侧，庆平路北侧（截图位置）",
+      "distance": 140,
+      "estimate": true,
+      "source": "https://map.baidu.com/search/%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E5%9C%86%E6%96%B9%E5%B9%BF%E5%9C%BA%20%E7%94%84%E5%8A%9F%E5%A4%AB%E7%89%9B%E6%9D%82/@12598825.78,2618439.56,19z?querytype=s&wd=%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E5%9C%86%E6%96%B9%E5%B9%BF%E5%9C%BA%20%E7%94%84%E5%8A%9F%E5%A4%AB%E7%89%9B%E6%9D%82&c=138&from=webmap",
+      "checkedAt": "2026-12-04",
+      "sourceType": "用户提供的地图截图",
+      "sourceImages": [
+        1,
+        4
+      ],
+      "distanceSource": "依据截图相对位置粗估，取整至10米，非地图实测"
+    },
+    {
+      "name": "叶记烧腊快餐",
+      "short": "叶记烧腊快餐",
+      "type": "烧腊卤味",
+      "address": "圆方广场员工村6栋南侧，月祥便利店西侧（截图位置）",
+      "distance": 140,
+      "estimate": true,
+      "source": "https://map.baidu.com/search/%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E5%9C%86%E6%96%B9%E5%B9%BF%E5%9C%BA%20%E5%8F%B6%E8%AE%B0%E7%83%A7%E8%85%8A%E5%BF%AB%E9%A4%90/@12598825.78,2618439.56,19z?querytype=s&wd=%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E5%9C%86%E6%96%B9%E5%B9%BF%E5%9C%BA%20%E5%8F%B6%E8%AE%B0%E7%83%A7%E8%85%8A%E5%BF%AB%E9%A4%90&c=138&from=webmap",
+      "checkedAt": "2026-12-04",
+      "sourceType": "用户提供的地图截图",
+      "sourceImages": [
+        3
+      ],
+      "distanceSource": "依据截图相对位置粗估，取整至10米，非地图实测"
+    },
+    {
+      "name": "味都瓦罐饭",
+      "short": "味都瓦罐饭",
+      "type": "中式快餐",
+      "address": "圆方广场员工村6栋南侧，月祥便利店附近（截图位置）",
+      "distance": 120,
+      "estimate": true,
+      "source": "https://map.baidu.com/search/%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E5%9C%86%E6%96%B9%E5%B9%BF%E5%9C%BA%20%E5%91%B3%E9%83%BD%E7%93%A6%E7%BD%90%E9%A5%AD/@12598825.78,2618439.56,19z?querytype=s&wd=%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E5%9C%86%E6%96%B9%E5%B9%BF%E5%9C%BA%20%E5%91%B3%E9%83%BD%E7%93%A6%E7%BD%90%E9%A5%AD&c=138&from=webmap",
+      "checkedAt": "2026-12-04",
+      "sourceType": "用户提供的地图截图",
+      "sourceImages": [
+        3
+      ],
+      "distanceSource": "依据截图相对位置粗估，取整至10米，非地图实测"
+    },
+    {
+      "name": "潮轩私房菜",
+      "short": "潮轩私房菜",
+      "type": "家常私房菜",
+      "address": "圆方广场员工村内，百果园东侧（截图位置）",
+      "distance": 210,
+      "estimate": true,
+      "source": "https://map.baidu.com/search/%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E5%9C%86%E6%96%B9%E5%B9%BF%E5%9C%BA%20%E6%BD%AE%E8%BD%A9%E7%A7%81%E6%88%BF%E8%8F%9C/@12598825.78,2618439.56,19z?querytype=s&wd=%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E5%9C%86%E6%96%B9%E5%B9%BF%E5%9C%BA%20%E6%BD%AE%E8%BD%A9%E7%A7%81%E6%88%BF%E8%8F%9C&c=138&from=webmap",
+      "checkedAt": "2026-12-04",
+      "sourceType": "用户提供的地图截图",
+      "sourceImages": [
+        2
+      ],
+      "distanceSource": "依据截图相对位置粗估，取整至10米，非地图实测"
+    }
+  ],
+  "alreadyIncluded": [
+    "黄大妈超级木桶饭(圆方广场店)",
+    "头家隆江猪脚饭",
+    "邓氏老海记顺德烧鹅(桂城店)",
+    "依立香饭·紫砂鸡汤煲饭(天安数码城店)",
+    "潮汕物个猪脚饭(圆方广场店)",
+    "穆蓝拉面(圆方广场店)",
+    "东北饺子馆",
+    "燊荣记",
+    "开心花甲粉(庆平路店)"
+  ],
+  "notes": "仅录入餐饮店。截图中的便利店、水果店及其他非餐饮地点不录入。未逐店确认营业状态或午间营业时间。"
+}
