@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-04",
+  "center": {
+    "name": "天安数码城6期-1座",
+    "baiduMercator": [
+      12598825.78,
+      2618439.56
+    ],
+    "uid": "11d4d32dd56f28616849f3de"
+  },
+  "method": "百度地图网页：定位中心后放大至当地最大21级，标尺5米；附近搜索快餐、饭、面、粉、粥、饺，按搜索结果显示的中心距离筛选<=500米。附近搜索会自动改变缩放级别。",
+  "requestedScaleMeters": 1,
+  "observedMaximumScaleMeters": 5,
+  "distanceKind": "地图附近搜索显示的直线距离；不是步行距离，也不表示精确到1米",
+  "limitations": "未逐店确认营业状态与午间营业时间，地图结果不是全量。",
+  "counts": {
+    "before": {
+      "200": 8,
+      "500": 44,
+      "1000": 85
+    },
+    "after": {
+      "200": 11,
+      "500": 57,
+      "1000": 98
+    }
+  },
+  "added": [
+    {
+      "name": "东北饺子馆",
+      "short": "东北饺子馆",
+      "type": "饺子馄饨",
+      "address": "桂城街道庆平路6号圆方广场6号楼首层A35-36号铺",
+      "distance": 122,
+      "source": "https://map.baidu.com/search/%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E4%B8%9C%E5%8C%97%E9%A5%BA%E5%AD%90%E9%A6%86/@12598825.78,2618439.56,19z?querytype=s&wd=%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E4%B8%9C%E5%8C%97%E9%A5%BA%E5%AD%90%E9%A6%86&c=138&from=webmap",
+      "checkedAt": "2026-12-04",
+      "distanceSource": "百度地图附近搜索",
+      "query": "饺",
+      "nearbySource": "https://map.baidu.com/search/%E9%A5%BA/@12598825.78,2618439.56,19z?querytype=nb&c=138&wd=%E9%A5%BA&uid=11d4d32dd56f28616849f3de&nb_x=12598825.78&nb_y=2618439.56&r=1000&gr_radius=1000&pn=0"
+    },
+    {
+      "name": "开心花甲粉(庆平路店)",
+      "short": "开心花甲粉",
+      "type": "粉面",
+      "address": "桂城街道南舜圆方广场",
+      "distance": 117,
+      "source": "https://map.baidu.com/search/%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E5%BC%80%E5%BF%83%E8%8A%B1%E7%94%B2%E7%B2%89(%E5%BA%86%E5%B9%B3%E8%B7%AF%E5%BA%97)/@12598825.78,2618439.56,19z?querytype=s&wd=%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E5%BC%80%E5%BF%83%E8%8A%B1%E7%94%B2%E7%B2%89(%E5%BA%86%E5%B9%B3%E8%B7%AF%E5%BA%97)&c=138&from=webmap",
+      "checkedAt": "2026-12-04",
+      "distanceSource": "百度地图附近搜索",
+      "query": "粉",
+      "nearbySource": "https://map.baidu.com/search/%E7%B2%89/@12598825.78,2618439.56,19z?querytype=nb&c=138&wd=%E7%B2%89&uid=11d4d32dd56f28616849f3de&nb_x=12598825.78&nb_y=2618439.56&r=1000&gr_radius=1000&pn=0"
+    },
+    {
+      "name": "潮汕砂锅粥",
+      "short": "潮汕砂锅粥",
+      "type": "粥类",
+      "address": "简平路佛山天安数码城",
+      "distance": 183,
+      "source": "https://map.baidu.com/search/%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E6%BD%AE%E6%B1%95%E7%A0%82%E9%94%85%E7%B2%A5/@12598825.78,2618439.56,19z?querytype=s&wd=%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E6%BD%AE%E6%B1%95%E7%A0%82%E9%94%85%E7%B2%A5&c=138&from=webmap",
+      "checkedAt": "2026-12-04",
+      "distanceSource": "百度地图附近搜索",
+      "query": "粥",
+      "nearbySource": "https://map.baidu.com/search/%E7%B2%A5/@12598825.78,2618439.56,19z?querytype=nb&c=138&wd=%E7%B2%A5&uid=11d4d32dd56f28616849f3de&nb_x=12598825.78&nb_y=2618439.56&r=1000&gr_radius=1000&pn=0"
+    },
+    {
+      "name": "黄大妈超级木桶饭(圆方广场店)",
+      "short": "黄大妈木桶饭",
+      "type": "中式快餐",
+      "address": "庆安路6号圆方广场A17铺",
+      "distance": 202,
+      "source": "https://map.baidu.com/search/%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E9%BB%84%E5%A4%A7%E5%A6%88%E8%B6%85%E7%BA%A7%E6%9C%A8%E6%A1%B6%E9%A5%AD(%E5%9C%86%E6%96%B9%E5%B9%BF%E5%9C%BA%E5%BA%97)/@12598825.78,2618439.56,19z?querytype=s&wd=%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E9%BB%84%E5%A4%A7%E5%A6%88%E8%B6%85%E7%BA%A7%E6%9C%A8%E6%A1%B6%E9%A5%AD(%E5%9C%86%E6%96%B9%E5%B9%BF%E5%9C%BA%E5%BA%97)&c=138&from=webmap",
+      "checkedAt": "2026-12-04",
+      "distanceSource": "百度地图附近搜索",
+      "query": "饭",
+      "nearbySource": "https://map.baidu.com/search/%E9%A5%AD/@12598825.78,2618439.56,19z?querytype=nb&c=138&wd=%E9%A5%AD&uid=11d4d32dd56f28616849f3de&nb_x=12598825.78&nb_y=2618439.56&r=1000&gr_radius=1000&pn=0"
+    },
+    {
+      "name": "潮味猪脚饭汤粉汤饭(庆安路店)",
+      "short": "潮味猪脚饭",
+      "type": "烧腊卤味",
+      "address": "庆安路6号圆方广场公共生活区综合楼首层C-08号",
+      "distance": 270,
+      "source": "https://map.baidu.com/search/%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E6%BD%AE%E5%91%B3%E7%8C%AA%E8%84%9A%E9%A5%AD%E6%B1%A4%E7%B2%89%E6%B1%A4%E9%A5%AD(%E5%BA%86%E5%AE%89%E8%B7%AF%E5%BA%97)/@12598825.78,2618439.56,19z?querytype=s&wd=%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E6%BD%AE%E5%91%B3%E7%8C%AA%E8%84%9A%E9%A5%AD%E6%B1%A4%E7%B2%89%E6%B1%A4%E9%A5%AD(%E5%BA%86%E5%AE%89%E8%B7%AF%E5%BA%97)&c=138&from=webmap",
+      "checkedAt": "2026-12-04",
+      "distanceSource": "百度地图附近搜索",
+      "query": "饭",
+      "nearbySource": "https://map.baidu.com/search/%E9%A5%AD/@12598825.78,2618439.56,19z?querytype=nb&c=138&wd=%E9%A5%AD&uid=11d4d32dd56f28616849f3de&nb_x=12598825.78&nb_y=2618439.56&r=1000&gr_radius=1000&pn=0"
+    },
+    {
+      "name": "四海水饺(南舜怡海港店)",
+      "short": "四海水饺",
+      "type": "饺子馄饨",
+      "address": "益田假日天地怡海港5座",
+      "distance": 347,
+      "source": "https://map.baidu.com/search/%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E5%9B%9B%E6%B5%B7%E6%B0%B4%E9%A5%BA(%E5%8D%97%E8%88%9C%E6%80%A1%E6%B5%B7%E6%B8%AF%E5%BA%97)/@12598825.78,2618439.56,19z?querytype=s&wd=%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E5%9B%9B%E6%B5%B7%E6%B0%B4%E9%A5%BA(%E5%8D%97%E8%88%9C%E6%80%A1%E6%B5%B7%E6%B8%AF%E5%BA%97)&c=138&from=webmap",
+      "checkedAt": "2026-12-04",
+      "distanceSource": "百度地图附近搜索",
+      "query": "饺",
+      "nearbySource": "https://map.baidu.com/search/%E9%A5%BA/@12598825.78,2618439.56,19z?querytype=nb&c=138&wd=%E9%A5%BA&uid=11d4d32dd56f28616849f3de&nb_x=12598825.78&nb_y=2618439.56&r=1000&gr_radius=1000&pn=0"
+    },
+    {
+      "name": "鲜料土陶砂锅煲仔饭",
+      "short": "鲜料煲仔饭",
+      "type": "中式快餐",
+      "address": "庆安路员工村北侧约70米",
+      "distance": 350,
+      "source": "https://map.baidu.com/search/%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E9%B2%9C%E6%96%99%E5%9C%9F%E9%99%B6%E7%A0%82%E9%94%85%E7%85%B2%E4%BB%94%E9%A5%AD/@12598825.78,2618439.56,19z?querytype=s&wd=%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E9%B2%9C%E6%96%99%E5%9C%9F%E9%99%B6%E7%A0%82%E9%94%85%E7%85%B2%E4%BB%94%E9%A5%AD&c=138&from=webmap",
+      "checkedAt": "2026-12-04",
+      "distanceSource": "百度地图附近搜索",
+      "query": "饭",
+      "nearbySource": "https://map.baidu.com/search/%E9%A5%AD/@12598825.78,2618439.56,19z?querytype=nb&c=138&wd=%E9%A5%AD&uid=11d4d32dd56f28616849f3de&nb_x=12598825.78&nb_y=2618439.56&r=1000&gr_radius=1000&pn=0"
+    },
+    {
+      "name": "柳爱螺-螺蛳粉(春风里店)",
+      "short": "柳爱螺螺蛳粉",
+      "type": "粉面",
+      "address": "桂城街道简平路6号5座107铺",
+      "distance": 352,
+      "source": "https://map.baidu.com/search/%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E6%9F%B3%E7%88%B1%E8%9E%BA-%E8%9E%BA%E8%9B%B3%E7%B2%89(%E6%98%A5%E9%A3%8E%E9%87%8C%E5%BA%97)/@12598825.78,2618439.56,19z?querytype=s&wd=%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E6%9F%B3%E7%88%B1%E8%9E%BA-%E8%9E%BA%E8%9B%B3%E7%B2%89(%E6%98%A5%E9%A3%8E%E9%87%8C%E5%BA%97)&c=138&from=webmap",
+      "checkedAt": "2026-12-04",
+      "distanceSource": "百度地图附近搜索",
+      "query": "粉",
+      "nearbySource": "https://map.baidu.com/search/%E7%B2%89/@12598825.78,2618439.56,19z?querytype=nb&c=138&wd=%E7%B2%89&uid=11d4d32dd56f28616849f3de&nb_x=12598825.78&nb_y=2618439.56&r=1000&gr_radius=1000&pn=0"
+    },
+    {
+      "name": "够姜海南鸡饭金牌咖喱",
+      "short": "够姜海南鸡饭",
+      "type": "东南亚菜",
+      "address": "简平路南舜怡海港",
+      "distance": 355,
+      "source": "https://map.baidu.com/search/%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E5%A4%9F%E5%A7%9C%E6%B5%B7%E5%8D%97%E9%B8%A1%E9%A5%AD%E9%87%91%E7%89%8C%E5%92%96%E5%96%B1/@12598825.78,2618439.56,19z?querytype=s&wd=%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E5%A4%9F%E5%A7%9C%E6%B5%B7%E5%8D%97%E9%B8%A1%E9%A5%AD%E9%87%91%E7%89%8C%E5%92%96%E5%96%B1&c=138&from=webmap",
+      "checkedAt": "2026-12-04",
+      "distanceSource": "百度地图附近搜索",
+      "query": "饭",
+      "nearbySource": "https://map.baidu.com/search/%E9%A5%AD/@12598825.78,2618439.56,19z?querytype=nb&c=138&wd=%E9%A5%AD&uid=11d4d32dd56f28616849f3de&nb_x=12598825.78&nb_y=2618439.56&r=1000&gr_radius=1000&pn=0"
+    },
+    {
+      "name": "爱尚食黄焖鸡米饭(金百福都市广场店)",
+      "short": "爱尚食黄焖鸡",
+      "type": "中式快餐",
+      "address": "东平路20号南舜·金百福都市广场",
+      "distance": 368,
+      "source": "https://map.baidu.com/search/%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E7%88%B1%E5%B0%9A%E9%A3%9F%E9%BB%84%E7%84%96%E9%B8%A1%E7%B1%B3%E9%A5%AD(%E9%87%91%E7%99%BE%E7%A6%8F%E9%83%BD%E5%B8%82%E5%B9%BF%E5%9C%BA%E5%BA%97)/@12598825.78,2618439.56,19z?querytype=s&wd=%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E7%88%B1%E5%B0%9A%E9%A3%9F%E9%BB%84%E7%84%96%E9%B8%A1%E7%B1%B3%E9%A5%AD(%E9%87%91%E7%99%BE%E7%A6%8F%E9%83%BD%E5%B8%82%E5%B9%BF%E5%9C%BA%E5%BA%97)&c=138&from=webmap",
+      "checkedAt": "2026-12-04",
+      "distanceSource": "百度地图附近搜索",
+      "query": "快餐",
+      "nearbySource": "https://map.baidu.com/search/%E5%BF%AB%E9%A4%90/@12598825.78,2618439.56,19z?querytype=nb&c=138&wd=%E5%BF%AB%E9%A4%90&uid=11d4d32dd56f28616849f3de&nb_x=12598825.78&nb_y=2618439.56&r=1000&gr_radius=1000&pn=1"
+    },
+    {
+      "name": "螺大福柳州螺蛳粉(春风里店)",
+      "short": "螺大福螺蛳粉",
+      "type": "粉面",
+      "address": "简平路员工村北侧约90米",
+      "distance": 370,
+      "source": "https://map.baidu.com/search/%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E8%9E%BA%E5%A4%A7%E7%A6%8F%E6%9F%B3%E5%B7%9E%E8%9E%BA%E8%9B%B3%E7%B2%89(%E6%98%A5%E9%A3%8E%E9%87%8C%E5%BA%97)/@12598825.78,2618439.56,19z?querytype=s&wd=%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E8%9E%BA%E5%A4%A7%E7%A6%8F%E6%9F%B3%E5%B7%9E%E8%9E%BA%E8%9B%B3%E7%B2%89(%E6%98%A5%E9%A3%8E%E9%87%8C%E5%BA%97)&c=138&from=webmap",
+      "checkedAt": "2026-12-04",
+      "distanceSource": "百度地图附近搜索",
+      "query": "粉",
+      "nearbySource": "https://map.baidu.com/search/%E7%B2%89/@12598825.78,2618439.56,19z?querytype=nb&c=138&wd=%E7%B2%89&uid=11d4d32dd56f28616849f3de&nb_x=12598825.78&nb_y=2618439.56&r=1000&gr_radius=1000&pn=0"
+    },
+    {
+      "name": "曾记潮汕砂锅粥大排档(怡海港8座店)",
+      "short": "曾记砂锅粥",
+      "type": "粥类",
+      "address": "简平路7号南舜广场怡海港8座首层",
+      "distance": 462,
+      "source": "https://map.baidu.com/search/%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E6%9B%BE%E8%AE%B0%E6%BD%AE%E6%B1%95%E7%A0%82%E9%94%85%E7%B2%A5%E5%A4%A7%E6%8E%92%E6%A1%A3(%E6%80%A1%E6%B5%B7%E6%B8%AF8%E5%BA%A7%E5%BA%97)/@12598825.78,2618439.56,19z?querytype=s&wd=%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E6%9B%BE%E8%AE%B0%E6%BD%AE%E6%B1%95%E7%A0%82%E9%94%85%E7%B2%A5%E5%A4%A7%E6%8E%92%E6%A1%A3(%E6%80%A1%E6%B5%B7%E6%B8%AF8%E5%BA%A7%E5%BA%97)&c=138&from=webmap",
+      "checkedAt": "2026-12-04",
+      "distanceSource": "百度地图附近搜索",
+      "query": "粥",
+      "nearbySource": "https://map.baidu.com/search/%E7%B2%A5/@12598825.78,2618439.56,19z?querytype=nb&c=138&wd=%E7%B2%A5&uid=11d4d32dd56f28616849f3de&nb_x=12598825.78&nb_y=2618439.56&r=1000&gr_radius=1000&pn=0"
+    },
+    {
+      "name": "粤来粤顺饮茶食饭",
+      "short": "粤来粤顺",
+      "type": "粤菜顺德菜",
+      "address": "华翠南路南舜怡海港",
+      "distance": 494,
+      "source": "https://map.baidu.com/search/%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E7%B2%A4%E6%9D%A5%E7%B2%A4%E9%A1%BA%E9%A5%AE%E8%8C%B6%E9%A3%9F%E9%A5%AD/@12598825.78,2618439.56,19z?querytype=s&wd=%E4%BD%9B%E5%B1%B1%E5%B8%82%E5%8D%97%E6%B5%B7%E5%8C%BA%20%E7%B2%A4%E6%9D%A5%E7%B2%A4%E9%A1%BA%E9%A5%AE%E8%8C%B6%E9%A3%9F%E9%A5%AD&c=138&from=webmap",
+      "checkedAt": "2026-12-04",
+      "distanceSource": "百度地图附近搜索",
+      "query": "饭",
+      "nearbySource": "https://map.baidu.com/search/%E9%A5%AD/@12598825.78,2618439.56,19z?querytype=nb&c=138&wd=%E9%A5%AD&uid=11d4d32dd56f28616849f3de&nb_x=12598825.78&nb_y=2618439.56&r=1000&gr_radius=1000&pn=0"
+    }
+  ],
+  "excluded": [
+    {
+      "name": "老郑州盒饭(怡海港店)",
+      "distance": 496,
+      "reason": "地图明确提示营业状态可能有变化，暂不加入抽签池"
+    },
+    {
+      "name": "手工饺子",
+      "distance": 483,
+      "reason": "名称和地址过于笼统，无法排除与同商圈饺子店重复"
+    }
+  ]
+}
