@@ -3,41 +3,84 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#f3f6f2">
-  <meta name="description" content="桂城天安数码城周边午餐抽签：200米、500米、1公里，抽店名或餐饮类型。无需登录，打开即用。">
+  <meta name="theme-color" content="#fffaf0">
+  <meta name="description" content="奶娃陪你选午饭。桂城天安数码城周边200米、500米、1公里，抽一家好店，或先选一种喜欢的口味。">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="饭点儿">
-  <title>饭点儿 · 桂城午餐转盘</title>
-  <link rel="icon" type="image/svg+xml" href="./icon.svg">
+  <title>饭点儿 · 奶娃陪你吃饭</title>
+  <link rel="icon" type="image/svg+xml" href="./icon.svg?v=20261207-naiwa">
   <link rel="manifest" href="./manifest.webmanifest">
-  <link rel="stylesheet" href="./style.css">
-  <script defer src="./app.js?v=20261207-filter"></script>
+  <link rel="preload" as="image" href="./assets/naiwa-lunch.webp">
+  <link rel="stylesheet" href="./style.css?v=20261207-naiwa">
+  <script defer src="./app.js?v=20261207-naiwa"></script>
 </head>
 <body>
+  <a class="skip-link" href="#picker">跳到午饭抽签</a>
   <main class="app">
-    <header class="topbar"><a class="brand" href="./" aria-label="饭点儿首页"><img src="./icon.svg" alt="" width="34" height="34"><span>饭点儿</span></a><span class="top-note">桂城午餐抽签</span></header>
-    <section class="intro" aria-labelledby="page-title"><p class="eyebrow">到饭点了，别再纠结</p><h1 id="page-title">午饭，<br>交给<span>运气。</span></h1><p class="location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-12A7 7 0 0 0 5 9c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.3"/></svg>天安数码城6期1座 · 周边好好吃饭</p></section>
-    <a href="./map.html" style="display:block;padding:16px 18px;margin-bottom:18px;border:1px solid #dce5d5;border-radius:16px;background:#fff;color:#205d43;text-decoration:none;font-size:15px;font-weight:600;min-height:54px">500米美食地图 · 65家午餐备选</a>
-    <section class="picker" aria-label="午餐随机选择">
-      <div class="range-heading"><h2>今天愿意走多远？</h2><span>按直线距离</span></div>
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="饭点儿首页"><img src="./icon.svg?v=20261207-naiwa" alt="" width="40" height="40"><span>饭点儿<small>奶娃陪你吃饭</small></span></a>
+      <nav aria-label="页面导航"><a class="nav-link" href="#directory">附近店铺</a><a class="nav-map" href="./map.html?v=20261207-naiwa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6Z"/><path d="M9 3v15M15 6v15"/></svg>美食地图</a></nav>
+    </header>
+
+    <section class="intro" aria-labelledby="page-title">
+      <div class="intro-copy">
+        <p class="eyebrow"><span></span>到饭点了，好好吃一顿。</p>
+        <h1 id="page-title">今天吃什么，<br><span>奶娃帮你选。</span></h1>
+        <p class="intro-description">把小纠结交给转盘，<br class="mobile-br">把好心情留给午饭。</p>
+        <p class="location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-12A7 7 0 0 0 5 9c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.3"/></svg>天安数码城 6 期 1 座 · 桂城</p>
+      </div>
+      <div class="mascot-scene">
+        <div class="mascot-halo" aria-hidden="true"></div>
+        <p class="mascot-bubble" id="mascot-message">吃饱饱，心情好。</p>
+        <img class="hero-mascot" src="./assets/naiwa-lunch.webp" alt="奶娃捧着饭碗，邀请你一起吃午饭" width="480" height="480" fetchpriority="high" decoding="async">
+        <span class="mascot-sign" aria-hidden="true">奶娃 · NAIWA</span>
+        <svg class="hero-spark spark-one" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 14.5 9.5 23 12 14.5 14.5 12 23 9.5 14.5 1 12 9.5 9.5Z"/></svg>
+        <svg class="hero-spark spark-two" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 14.5 9.5 23 12 14.5 14.5 12 23 9.5 14.5 1 12 9.5 9.5Z"/></svg>
+      </div>
+    </section>
+
+    <section class="picker" id="picker" aria-label="午餐随机选择">
+      <div class="picker-heading"><div><p class="section-kicker">给午饭一点小惊喜</p><h2>今天，愿意走多远？</h2></div><span class="distance-note">按直线距离</span></div>
       <div class="ranges" role="group" aria-label="选择距离范围">
-        <button data-radius="200" aria-pressed="false"><strong>200<span>米</span></strong><small id="count-200"></small></button>
-        <button data-radius="500" aria-pressed="false"><strong>500<span>米</span></strong><small id="count-500"></small></button>
-        <button data-radius="1000" aria-pressed="true"><strong>1<span>公里</span></strong><small id="count-1000"></small></button>
+        <button type="button" data-radius="200" aria-pressed="false"><span class="range-name">就在楼下</span><strong>200<span>米</span></strong><small id="count-200">18家可选</small></button>
+        <button type="button" data-radius="500" aria-pressed="true"><span class="range-name">散步刚刚好</span><strong>500<span>米</span></strong><small id="count-500">64家可选</small></button>
+        <button type="button" data-radius="1000" aria-pressed="false"><span class="range-name">多走一小会儿</span><strong>1<span>公里</span></strong><small id="count-1000">102家可选</small></button>
       </div>
-      <div class="mode-tabs" role="tablist" aria-label="转盘种类"><button id="tab-shop" role="tab" aria-controls="wheel-panel" aria-selected="true" data-mode="shop">抽店名</button><button id="tab-type" role="tab" aria-controls="wheel-panel" aria-selected="false" data-mode="type" tabindex="-1">抽类型</button></div>
+      <p id="range-summary" class="range-summary">500 米内的午餐灵感，等你来抽。</p>
+      <div class="mode-row"><div class="mode-tabs" role="tablist" aria-label="转盘种类"><button type="button" id="tab-shop" role="tab" aria-controls="wheel-panel" aria-selected="true" data-mode="shop">直接选一家</button><button type="button" id="tab-type" role="tab" aria-controls="wheel-panel" aria-selected="false" data-mode="type" tabindex="-1">先选个口味</button></div><label class="repeat-option"><input id="avoid-repeat" type="checkbox"><span>避开上一次</span></label></div>
       <div id="wheel-panel" role="tabpanel" aria-labelledby="tab-shop">
-        <div class="wheel-area"><div class="wheel-shadow"></div><div id="wheel" class="wheel"></div><div class="pointer" aria-hidden="true"></div></div>
-        <p id="wheel-caption" class="wheel-caption"></p>
-        <div class="result" id="result" aria-live="polite" aria-atomic="true"><p id="result-label" class="result-label">下一顿的小惊喜</p><h2 id="result-title">今天会抽中哪一家？</h2><p id="result-detail">选好距离，点一下就出发。</p><a id="result-map" class="result-link" target="_blank" rel="noopener noreferrer" hidden>在地图中查看</a><button id="result-type-list" class="result-link" hidden>查看这一类店铺</button></div>
-        <div class="draw-dock"><button id="spin" class="spin-button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="8" cy="8" r="1"/><circle cx="16" cy="8" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="8" cy="16" r="1"/><circle cx="16" cy="16" r="1"/></svg><span id="spin-label">帮我选一家</span></button></div>
+        <div class="wheel-side">
+          <div class="wheel-area"><div class="wheel-shadow"></div><div id="wheel" class="wheel"></div><div class="pointer" aria-hidden="true"></div></div>
+          <p id="wheel-caption" class="wheel-caption"></p>
+        </div>
+        <div class="decision-side">
+          <div class="result" id="result" aria-live="polite" aria-atomic="true">
+            <span class="result-stamp" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M7 18h26c-1 11-6 16-13 16S8 29 7 18Z"/><path d="M12 13 26 4M19 14 32 6"/></svg></span>
+            <p id="result-label" class="result-label">奶娃的午饭提案</p>
+            <h2 id="result-title">下一顿，<br>会是什么好滋味？</h2>
+            <p id="result-detail">选好距离，轻轻一点。<br>今天的午饭就有着落啦。</p>
+            <div class="result-actions"><a id="result-map" class="result-link" target="_blank" rel="noopener noreferrer" hidden>在地图中查看</a><button type="button" id="result-type-list" class="result-link" hidden>看看这类店铺</button><button type="button" id="result-again" class="again-button" hidden>换一个</button></div>
+          </div>
+          <div class="draw-dock"><button type="button" id="spin" class="spin-button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="8" cy="8" r="1"/><circle cx="16" cy="8" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="8" cy="16" r="1"/><circle cx="16" cy="16" r="1"/></svg><span id="spin-label">奶娃，帮我选一家</span></button><p class="draw-note">不必想太多，先把饭吃好。</p></div>
+          <div class="history-panel" id="history-panel" hidden><p>最近抽到过</p><ul id="history-list"></ul></div>
+        </div>
       </div>
     </section>
-    <section class="directory" aria-labelledby="directory-title">
-      <button class="directory-toggle" id="directory-toggle" aria-expanded="false" aria-controls="directory-content"><span><strong id="directory-title">附近的午餐清单</strong><small id="directory-count"></small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button>
-      <div id="directory-content" hidden><label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><span class="sr-only">搜索店名、类型或地址</span><input id="search" type="search" placeholder="搜索店名、类型或地址" autocomplete="off"></label><p id="search-count" class="search-count" aria-live="polite"></p><ul id="shops" class="shop-list"></ul></div>
+
+    <a class="map-banner" href="./map.html?v=20261207-naiwa"><span class="map-banner-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6Z"/><path d="M9 3v15M15 6v15"/></svg></span><span><strong>想先看看附近有什么？</strong><small>打开 500 米美食地图 · 64 家午餐备选</small></span><span class="map-banner-label">看地图</span></a>
+
+    <section class="directory" id="directory" aria-labelledby="directory-title">
+      <button type="button" class="directory-toggle" id="directory-toggle" aria-expanded="true" aria-controls="directory-content"><span><span class="section-kicker">每一家，都值得好好吃</span><strong id="directory-title">附近的午餐清单</strong><small id="directory-count">500米内 · 64家</small></span><span class="directory-chevron"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg><span class="sr-only">展开或收起店铺清单</span></span></button>
+      <div id="directory-content">
+        <div class="directory-tools">
+          <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><span class="sr-only">搜索店名、类型或地址</span><input id="search" type="search" placeholder="搜搜店名、口味或地址" autocomplete="off"><button type="button" class="clear-search" id="clear-search" aria-label="清空搜索" hidden>×</button></label>
+          <div class="list-filters"><span class="filter-label">清单筛选</span><label><span class="sr-only">按口味筛选清单</span><select id="list-type"><option value="">全部口味</option></select></label><label><span class="sr-only">店铺排序</span><select id="list-sort"><option value="distance">距离优先</option><option value="name">店名排序</option></select></label></div>
+        </div>
+        <p id="search-count" class="search-count" aria-live="polite"></p>
+        <ul id="shops" class="shop-list"></ul>
+      </div>
     </section>
-    <footer><p>吃得开心，比纠结更重要。</p><small>现有103家可抽选，仍非全量。最近更新于2026年12月7日。<br>标“约”的距离按公开坐标或地图截图估算，边界可能有偏差。<br>未逐店核验营业状态及午间营业时间，出发前可在地图确认。</small><div class="footer-bottom"><span>无需登录 · 打开即用</span><span>饭点儿</span></div></footer>
+    <footer><div class="footer-greeting"><img src="./icon.svg?v=20261207-naiwa" alt="" width="32" height="32"><p>饭要好好吃，日子慢慢过。</p><span>奶娃陪你</span></div><p class="footer-info">共 <span id="catalogue-total">102</span> 家午餐备选 · 2026 年 12 月 7 日更新<br>距离按直线计算，标“约”的为估算值；出发前请确认营业状态。</p><div class="footer-bottom"><span>无需登录 · 打开即用</span><span>饭点儿 × NAIWA</span></div></footer>
   </main>
 </body>
 </html>
